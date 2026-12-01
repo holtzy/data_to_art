@@ -65,3 +65,8 @@ Artist + projects then appear automatically on `/artists`, the globe, home and g
   Portrait was only a Google Drive link → ask the user to drop it in `~/Downloads`.
   Photo filename carried a photographer credit → added a small "Portrait photo: …" line
   on the artist page. Dates given as month/year → used the 1st of the month.
+- 2026-12 **Dominic Royé** (1 of 2 projects): images in `~/Downloads/datatoart`. Project 2 only
+  had a link to the artist's site, whose images are small thumbnails → built the artist page +
+  project 1, listed project 2's images as missing. Cover cropped the title → **pad** with the
+  image's own background (`-extent`) instead of cropping. A PDF poster → `magick -density 200 file.pdf[0]`.
+  Extra social links (Bluesky, Instagram) have no field → a small "Find X on …" line on the artist page.

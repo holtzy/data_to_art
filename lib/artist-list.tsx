@@ -273,6 +273,23 @@ export const artistList = [
     homepageLink: "https://www.visualcinnamon.com",
     linkedinLink: "https://www.linkedin.com/in/nbremer/",
   },
+  {
+    name: "Dominic Royé",
+    descriptionShort: (
+      <>
+        <p>
+          A climate scientist who turns climate and geographic data into maps,
+          posters and generative art, and advocates for data literacy as a way
+          to build power and effect change.
+        </p>
+      </>
+    ),
+    folder: "dominic-roye",
+    location: [-8.6833, 42.8667], // [lng, lat] — Brión (A Coruña)
+    city: "Brión - 🇪🇸",
+    homepageLink: "https://dominicroye.github.io",
+    linkedinLink: "https://www.linkedin.com/in/dominicroye/",
+  },
 ] as const satisfies readonly Artist[];
 
 export const artistNumber = artistList.length;

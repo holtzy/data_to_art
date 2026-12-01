@@ -540,4 +540,24 @@ export const projectList: Project[] = [
       </>
     ),
   },
+  ////////
+  ///////
+  // DOMINIC ROYÉ
+  ////////
+  ///////
+  {
+    name: "The Shapes of Rivers",
+    folder: "shapes-of-rivers",
+    link: "https://dominicroye.github.io/shapes-of-rivers/",
+    artist: "dominic-roye",
+    date: new Date("2026-01-01"),
+    descriptionShort: (
+      <>
+        <p>
+          The world&apos;s rivers redrawn from source to mouth, together forming
+          a single glowing drop: an interactive page and a poster.
+        </p>
+      </>
+    ),
+  },
 ];
