@@ -560,4 +560,19 @@ export const projectList: Project[] = [
       </>
     ),
   },
+  {
+    name: "Cities by Building Age",
+    folder: "cities-building-age",
+    link: "https://dominicroye.github.io/blog/visualize-urban-growth/",
+    artist: "dominic-roye",
+    date: new Date("2021-01-01"),
+    descriptionShort: (
+      <>
+        <p>
+          Circular maps of cities where every building is coloured by its year
+          of construction, from before 1890 to after 1999.
+        </p>
+      </>
+    ),
+  },
 ];

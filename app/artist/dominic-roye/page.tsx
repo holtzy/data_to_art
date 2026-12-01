@@ -62,8 +62,11 @@ export default function Page() {
           <p>
             In his personal projects he explores how{" "}
             <b>geographic data can become visual objects</b>: the shapes of the
-            world&apos;s rivers, or the age of every building in cities like
-            València.
+            world&apos;s rivers, or the{" "}
+            <Link href="/artist/dominic-roye/cities-building-age">
+              age of every building
+            </Link>{" "}
+            in cities like València.
           </p>
           <p>
             He advocates for <b>data literacy and graphicacy</b> as a way to
