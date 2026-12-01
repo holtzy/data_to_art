@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef } from "react";
 
 // Kit (ConvertKit) inline form. The embed script renders the form right next
@@ -32,11 +33,26 @@ export const Contact = () => {
         className="flex justify-center items-center min-h-[600px] py-16"
       >
         <div className="flex flex-col justify-center items-center max-w-[700px] mx-auto bg-white/90 py-16 px-10 text-black">
-          <h2 className="mb-4 border-none text-center">Stay in the loop</h2>
+          {/* Both curators, so the section doesn't read as a one-person project */}
+          <Link href="/about" className="flex -space-x-3 mb-6 no-underline">
+            {[
+              { src: "/asset/marthe-viallet.jpg", name: "Marthe Viallet" },
+              { src: "/asset/yan-holtz.png", name: "Yan Holtz" },
+            ].map(({ src, name }) => (
+              <img
+                key={name}
+                src={src}
+                alt={name}
+                className="w-16 h-16 rounded-full object-cover border-2 border-white"
+              />
+            ))}
+          </Link>
+          <h2 className="!mt-0 mb-4 border-none text-center">Stay in the loop</h2>
           <p className="mb-6 text-center max-w-lg">
-            Join the newsletter to hear when <b>new artists</b> join the
-            gallery, follow my little <b>dataviz projects</b>, and get the{" "}
-            <b>tips</b> I&apos;m writing.
+            We&apos;re <Link href="/about">Marthe and Yan</Link>, the two
+            curators behind Data To Art. Join the newsletter to hear when{" "}
+            <b>new artists</b> join the gallery, and get the{" "}
+            <b>dataviz projects and tips</b> we&apos;re working on.
           </p>
           <KitForm />
         </div>
