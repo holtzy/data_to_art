@@ -37,7 +37,11 @@ export default function Page() {
             Alongside research, he is an <b>R educator</b> and science
             communicator. He teaches cartography and data visualization, writes
             about maps and R, and is writing a book on data visualization. He
-            also co-founded the <i>Visualising Climate</i> conference and the
+            also co-founded the{" "}
+            <a href="https://visualisingclimate.com" target="_blank">
+              Visualising Climate
+            </a>{" "}
+            conference and the
             famous <b>#30DayChartChallenge</b>.
           </p>
         </div>
@@ -96,6 +100,10 @@ export default function Page() {
           Find Dominic on{" "}
           <a href="https://bsky.app/profile/drxeo.eu" target="_blank">
             Bluesky
+          </a>
+          ,{" "}
+          <a href="https://www.linkedin.com/in/dominicroye/" target="_blank">
+            LinkedIn
           </a>{" "}
           and{" "}
           <a href="https://www.instagram.com/dr_xeo/" target="_blank">
