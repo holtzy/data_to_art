@@ -575,4 +575,40 @@ export const projectList: Project[] = [
       </>
     ),
   },
+  ////////
+  ///////
+  // CHLOÉ MSSET
+  ////////
+  ///////
+  {
+    name: "Eurovision",
+    folder: "eurovision",
+    link: "https://chloe-msset.com/eurovision",
+    artist: "chloe-msset",
+    date: new Date("2024-01-01"),
+    descriptionShort: (
+      <>
+        <p>
+          Decades of Eurovision votes and European migration turned into
+          abstract patterns. Is it really just neighbours voting for
+          neighbours?
+        </p>
+      </>
+    ),
+  },
+  {
+    name: "Mires",
+    folder: "mires",
+    link: "https://chloe-msset.com/primetime-tv",
+    artist: "chloe-msset",
+    date: new Date("2017-01-01"),
+    descriptionShort: (
+      <>
+        <p>
+          A season of French public TV primetime, month by month, revealing how
+          little room was left for politics before the 2017 election.
+        </p>
+      </>
+    ),
+  },
 ];

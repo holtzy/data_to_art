@@ -290,6 +290,22 @@ export const artistList = [
     homepageLink: "https://dominicroye.github.io",
     linkedinLink: "https://www.linkedin.com/in/dominicroye/",
   },
+  {
+    name: "Chloé Msset",
+    descriptionShort: (
+      <>
+        <p>
+          Marseille-based artist turning trivial or overlooked data into
+          abstract pieces, where data analysis becomes a form of divination.
+        </p>
+      </>
+    ),
+    folder: "chloe-msset",
+    location: [5.3698, 43.2965], // [lng, lat] — Marseille
+    city: "Marseille - 🇫🇷",
+    homepageLink: "https://chloe-msset.com/art",
+    linkedinLink: "https://www.linkedin.com/in/chlo%C3%A9-msset-22786a47/",
+  },
 ] as const satisfies readonly Artist[];
 
 export const artistNumber = artistList.length;
