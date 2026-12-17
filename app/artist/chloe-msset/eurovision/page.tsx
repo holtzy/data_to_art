@@ -61,9 +61,11 @@ export default function Page() {
         marginTopRightColumn={82}
       />
 
+      <Spacing />
+
       <div className="wrapper">
         <p className="drop-cap">
-          <i>&laquo;&nbsp;Of course Denmark votes for Sweden!&nbsp;&raquo;</i>{" "}
+          <i>Of course Denmark votes for Sweden!</i>{" "}
           As far as Chloé remembers, every Eurovision Song Contest she watched
           was met by the same remarks: the votes are decided by the{" "}
           <b>relationships between countries</b>, not by the quality of the
