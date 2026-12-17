@@ -306,6 +306,23 @@ export const artistList = [
     homepageLink: "https://chloe-msset.com/art",
     linkedinLink: "https://www.linkedin.com/in/chlo%C3%A9-msset-22786a47/",
   },
+  {
+    name: "Tiziana Alocci",
+    descriptionShort: (
+      <>
+        <p>
+          London-based data artist mapping the unseen dimensions of life, from
+          city soundscapes to scents and memory, through visual and sonic
+          narratives.
+        </p>
+      </>
+    ),
+    folder: "tiziana-alocci",
+    location: [-0.1276, 51.5072], // [lng, lat] — London
+    city: "London - 🇬🇧",
+    homepageLink: "https://www.tizianaalocci.com",
+    linkedinLink: "https://www.linkedin.com/in/tizianaa/",
+  },
 ] as const satisfies readonly Artist[];
 
 export const artistNumber = artistList.length;

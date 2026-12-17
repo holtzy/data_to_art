@@ -611,4 +611,41 @@ export const projectList: Project[] = [
       </>
     ),
   },
+  ////////
+  ///////
+  // TIZIANA ALOCCI
+  ////////
+  ///////
+  {
+    name: "Nature in C Major",
+    folder: "nature-in-c-major",
+    link: "https://www.tizianaalocci.com/home/gucci-nature-in-c-major",
+    artist: "tiziana-alocci",
+    date: new Date("2025-04-01"),
+    descriptionShort: (
+      <>
+        <p>
+          Ten bamboo species and the sound of their bending, drawn in white ink
+          on black paper for Gucci&apos;s Bamboo Encounters at Milan Design
+          Week.
+        </p>
+      </>
+    ),
+  },
+  {
+    name: "Frequencies of Belonging",
+    folder: "frequencies-of-belonging",
+    link: "https://www.tizianaalocci.com/home/frequencies-of-belonging",
+    artist: "tiziana-alocci",
+    date: new Date("2025-04-11"),
+    descriptionShort: (
+      <>
+        <p>
+          Over 100 voices answering &ldquo;What does home mean to you?&rdquo;,
+          turned into a generative audiovisual installation on top of
+          Genoa&apos;s tallest tower.
+        </p>
+      </>
+    ),
+  },
 ];
